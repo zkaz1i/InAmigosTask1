@@ -1,0 +1,276 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ project.name }} | Inamigos Foundation{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/project.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- PROJECT BANNER -->
+<section class="project-banner">
+    <div class="project-banner-content">
+
+        <a href="{{ url_for('home') }}#projects"
+           class="back-link"
+           data-i18n="detail.back">
+            ← All Projects
+        </a>
+
+        <span class="project-category"
+              data-i18n="category.{{ project_id }}">
+            {{ project.category }}
+        </span>
+
+        <h1 data-i18n="project.{{ project_id }}">
+            {{ project.name }}
+        </h1>
+
+        <p class="project-tagline"
+           data-i18n="detail.{{ project_id }}.tagline">
+            {{ project.tagline }}
+        </p>
+
+        <p class="project-intro"
+           data-i18n="description.{{ project_id }}">
+            {{ project.description }}
+        </p>
+    </div>
+
+    <div class="project-banner-image">
+        <img src="{{ url_for('static', filename='images/projects/' + project.image) }}"
+            alt="{{ project.name }}">
+    </div>
+</section>
+
+
+<!-- ABOUT THE PROJECT -->
+<section class="project-about section-padding">
+
+    <div class="section-heading">
+        <span class="eyebrow" data-i18n="detail.about.label">
+            ABOUT THE INITIATIVE
+        </span>
+
+        <h2 data-i18n="detail.about.heading">
+            Understanding the purpose behind this initiative
+        </h2>
+    </div>
+
+    <div class="about-content">
+
+        <p data-i18n="detail.{{ project_id }}.about">
+            {{ project.about if project.about is defined else project.description }}
+        </p>
+
+        {% if project.why_it_matters is defined %}
+        <div class="why-it-matters">
+
+            <h3 data-i18n="detail.about.why">
+                Why this initiative matters
+            </h3>
+
+            <p data-i18n="detail.{{ project_id }}.why">
+                {{ project.why_it_matters }}
+            </p>
+
+        </div>
+        {% endif %}
+
+    </div>
+</section>
+
+
+<!-- FOCUS AREAS -->
+<section class="project-focus section-padding">
+
+    <div class="section-heading">
+
+        <span class="eyebrow" data-i18n="detail.focus.label">
+            OUR APPROACH
+        </span>
+
+        <h2 data-i18n="detail.focus.heading">
+            What we focus on
+        </h2>
+
+        <p data-i18n="detail.focus.description">
+            Our areas of focus reflect the needs and opportunities
+            this initiative aims to address.
+        </p>
+
+    </div>
+
+    <div class="focus-grid">
+
+        {% for item in project.focus %}
+        <article class="focus-card">
+
+            <span class="focus-number">
+                {{ "%02d"|format(loop.index) }}
+            </span>
+
+            <h3 data-i18n="detail.{{ project_id }}.focus.{{ loop.index0 }}">
+                {{ item }}
+            </h3>
+
+        </article>
+        {% endfor %}
+
+    </div>
+</section>
+
+
+<!-- ACTIVITIES -->
+<section class="project-activities section-padding">
+
+    <div class="section-heading">
+
+        <span class="eyebrow" data-i18n="detail.activities.label">
+            ON THE GROUND
+        </span>
+
+        <h2 data-i18n="detail.activities.heading">
+            Turning purpose into action
+        </h2>
+
+        <p data-i18n="detail.activities.description">
+            Activities and initiatives associated with this project.
+        </p>
+
+    </div>
+
+    {% if project.activities is string %}
+
+        <div class="activities-content">
+            <p data-i18n="detail.{{ project_id }}.activities.0">
+                {{ project.activities }}
+            </p>
+        </div>
+
+    {% else %}
+
+        <div class="activities-grid">
+
+            {% for activity in project.activities %}
+            <article class="activity-card">
+
+                <span class="activity-number">
+                    {{ "%02d"|format(loop.index) }}
+                </span>
+
+                <h3 data-i18n="detail.{{ project_id }}.activities.{{ loop.index0 }}.title">
+                    {{ activity.title }}
+                </h3>
+
+                <p data-i18n="detail.{{ project_id }}.activities.{{ loop.index0 }}.description">
+                    {{ activity.description }}
+                </p>
+
+            </article>
+            {% endfor %}
+
+        </div>
+
+    {% endif %}
+
+</section>
+
+
+<!-- IMPACT -->
+<section class="project-impact section-padding">
+
+    <span class="eyebrow" data-i18n="detail.impact.label">
+        REPORTED IMPACT
+    </span>
+
+    <div class="impact-number">
+        {{ project.impact }}
+    </div>
+
+    <h2 data-i18n="detail.{{ project_id }}.impact_label">
+        {{ project.impact_label }}
+    </h2>
+
+    <p>
+        <span data-i18n="detail.impact.description">
+            A figure reported by Inamigos Foundation.
+        </span>
+
+        <br>
+
+        <small>
+            <span data-i18n="detail.impact.source">
+                Source:
+            </span>
+
+            <span data-i18n="detail.{{ project_id }}.impact_source">
+                {{ project.impact_source }}
+            </span>
+        </small>
+    </p>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+<section class="project-gallery section-padding">
+
+    <div class="section-heading">
+
+        <span class="eyebrow" data-i18n="detail.gallery.label">
+            MOMENTS FROM THE INITIATIVE
+        </span>
+
+        <h2 data-i18n="detail.gallery.heading">
+            Our work in pictures
+        </h2>
+
+        <p data-i18n="detail.gallery.description">
+            A glimpse into the activities, people and experiences
+            associated with this initiative.
+        </p>
+
+    </div>
+
+    <div class="gallery-grid">
+        {% for number in range(1, 4) %}
+        <div class="gallery-placeholder">
+            <img
+                src="{{ url_for('static', filename='images/projects/' ~ project_id ~ '/' ~ project_id ~ number ~ '.png') }}"
+                alt="{{ project.name }} activity photograph {{ number }}"
+            >
+        </div>
+        {% endfor %}
+    </div>
+
+</section>
+
+
+<!-- CLOSING CTA -->
+<section class="project-cta section-padding">
+
+    <span class="eyebrow" data-i18n="detail.cta.label">
+        BE PART OF THE CHANGE
+    </span>
+
+    <h2 data-i18n="detail.cta.heading">
+        Every contribution can make a difference.
+    </h2>
+
+    <p data-i18n="detail.cta.description">
+        Explore the work of Inamigos Foundation and discover
+        the different initiatives working towards a better tomorrow.
+    </p>
+
+    <a href="{{ url_for('home') }}#projects"
+       class="project-button"
+       data-i18n="detail.cta.button">
+        Explore Other Projects →
+    </a>
+
+</section>
+
+{% endblock %}

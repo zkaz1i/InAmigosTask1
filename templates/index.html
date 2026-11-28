@@ -1,0 +1,512 @@
+{% extends "base.html" %}
+
+{% block title %}Inamigos Foundation | Building a Better Tomorrow{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-layout">
+        <div class="hero-content">
+            <span class="eyebrow" data-i18n="hero.eyebrow">TOGETHER, WE CAN MAKE A DIFFERENCE</span>
+
+            <h1>
+                <span data-i18n="hero.title1">Small Acts.</span><br>
+                <span data-i18n="hero.title2">Lasting Impact.</span>
+            </h1>
+
+            <p data-i18n="hero.description">
+                Creating opportunities, nurturing communities and building
+                a future where everyone has the chance to thrive.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.button1">Explore Our Projects</a>
+                <a href="#about" class="btn btn-outline" data-i18n="hero.button2">Discover Inamigos</a>
+            </div>
+
+            <div class="hero-note">
+                <span class="hero-dot"></span>
+                <span data-i18n="hero.note">Working towards a more inclusive and sustainable tomorrow</span>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="hero-art-circle circle-one"></div>
+            <div class="hero-art-circle circle-two"></div>
+
+            <div class="hero-art-content">
+                <span class="hero-leaf">🌿</span>
+                <p data-i18n="hero.art1">Compassion in action.</p>
+                <h2>
+                    <span data-i18n="hero.art2">Change begins</span><br>
+                    <span data-i18n="hero.art3">with us.</span>
+                </h2>
+                <span class="hero-art-caption">INAMIGOS FOUNDATION</span>
+            </div>
+
+            <div class="floating-note note-top">🌱 <span data-i18n="hero.note1">A greener tomorrow</span></div>
+            <div class="floating-note note-bottom">🤝 <span data-i18n="hero.note2">Stronger communities</span></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="about-section" id="about">
+    <div class="container about-layout">
+
+        <div class="about-visual">
+            <div class="about-visual-main">
+                <span data-i18n="about.visual">OUR PURPOSE</span>
+                <h2>
+                    <span data-i18n="about.visual1">People.</span><br>
+                    <span data-i18n="about.visual2">Purpose.</span><br>
+                    <span data-i18n="about.visual3">Progress.</span>
+                </h2>
+                <div class="about-decoration">✳</div>
+            </div>
+            <div class="about-visual-tag" data-i18n="about.since">Since 2020</div>
+        </div>
+
+        <div class="about-content">
+            <span class="section-label" data-i18n="about.label">WHO WE ARE</span>
+            <h2 class="section-title" data-i18n="about.heading">
+                A foundation built on the belief that every life matters.
+            </h2>
+
+            <p data-i18n="about.p1">
+                Inamigos Foundation is a non-profit organisation founded
+                on 23 September 2020 by Govind Shukla. Through community
+                initiatives and grassroots engagement, the organisation
+                works towards creating positive social change.
+            </p>
+
+            <p data-i18n="about.p2">
+                Its initiatives focus on education, women empowerment,
+                environmental sustainability, community welfare, youth
+                development and animal care.
+            </p>
+
+            <a href="https://inamigosfoundation.org.in/"
+               target="_blank" rel="noopener noreferrer"
+               class="text-link" data-i18n="about.link">
+                Visit the official website →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MISSION AND VISION -->
+<section class="purpose-section">
+    <div class="container purpose-grid">
+
+        <div class="purpose-card mission-card">
+            <span class="purpose-icon">◎</span>
+            <span class="section-label" data-i18n="purpose.mission.label">OUR MISSION</span>
+            <h2 data-i18n="purpose.mission.heading">Turn compassion into meaningful action.</h2>
+            <p data-i18n="purpose.mission.description">
+                To support underserved communities through initiatives
+                that promote education, empowerment, welfare and
+                sustainable development.
+            </p>
+        </div>
+
+        <div class="purpose-card vision-card">
+            <span class="purpose-icon">✳</span>
+            <span class="section-label" data-i18n="purpose.vision.label">OUR VISION</span>
+            <h2 data-i18n="purpose.vision.heading">A world where opportunities are within everyone's reach.</h2>
+            <p data-i18n="purpose.vision.description">
+                To contribute towards an inclusive, compassionate and
+                sustainable society where individuals, communities
+                and the environment can thrive.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CREDENTIALS & RECOGNITIONS -->
+<section class="credentials-section">
+    <div class="container">
+
+        <div class="section-heading centered">
+            <span class="section-label" data-i18n="credentials.label">
+                OUR CREDENTIALS
+            </span>
+
+            <h2 class="section-title" data-i18n="credentials.heading">
+                Built on recognised standards and registrations.
+            </h2>
+
+            <p class="section-description" data-i18n="credentials.description">
+                Inamigos Foundation reports the following registrations
+                and certifications as part of its organisational credentials.
+            </p>
+        </div>
+
+        <div class="credentials-grid">
+
+            <article class="credential-card">
+                <span class="credential-symbol">§</span>
+                <h3>Section 8</h3>
+                <p data-i18n="credentials.section8">
+                    Registered under Section 8 and licensed by the Central Government.
+                </p>
+            </article>
+
+            <article class="credential-card">
+                <span class="credential-symbol">✓</span>
+                <h3>80G & 12A</h3>
+                <p data-i18n="credentials.tax">
+                    Tax-related registrations supporting eligible charitable activities and donor benefits.
+                </p>
+            </article>
+
+            <article class="credential-card">
+                <span class="credential-symbol">◇</span>
+                <h3>CSR-1</h3>
+                <p data-i18n="credentials.csr">
+                    Registered for participation in eligible corporate social responsibility activities.
+                </p>
+            </article>
+
+            <article class="credential-card">
+                <span class="credential-symbol">◎</span>
+                <h3>NITI Aayog</h3>
+                <p data-i18n="credentials.niti">
+                    Registered with NITI Aayog.
+                </p>
+            </article>
+
+            <article class="credential-card">
+                <span class="credential-symbol">✳</span>
+                <h3>ISO 9001:2015</h3>
+                <p data-i18n="credentials.iso">
+                    Reports IAF ISO 9001:2015 certification for quality management.
+                </p>
+            </article>
+
+        </div>
+
+        <p class="credentials-note" data-i18n="credentials.note">
+            Registration and certification details are based on information
+            published by Inamigos Foundation.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- AWARD RECOGNITION -->
+<section class="award-section">
+    <div class="container award-layout">
+
+        <div class="award-image">
+            <img src="{{ url_for('static', filename='images/recognition/award.jpg') }}"
+                alt="Inamigos Foundation receiving the Top 5 Best NGOs of the Year 2025 recognition">
+        </div>
+
+        <div class="award-content">
+            <span class="section-label" data-i18n="award.label">
+                RECOGNITION & ACHIEVEMENT
+            </span>
+
+            <span class="award-year">2025</span>
+
+            <h2 data-i18n="award.heading">
+                A moment worth celebrating.
+            </h2>
+
+            <h3 data-i18n="award.title">
+                Top 5 Best NGOs of the Year
+            </h3>
+
+            <p data-i18n="award.description">
+                Inamigos Foundation shared its recognition among the
+                Top 5 Best NGOs of the Year 2025, in connection with
+                the Indian Social Impact Awards 2025.
+            </p>
+
+            <div class="award-details">
+                <p>
+                    <strong data-i18n="award.presenter.label">Presented by</strong>
+                    <span data-i18n="award.presenter.value">
+                        Mayor of Delhi
+                    </span>
+                </p>
+
+                <p>
+                    <strong data-i18n="award.venue.label">Venue</strong>
+                    <span data-i18n="award.venue.value">
+                        Hyatt Centric, New Delhi
+                    </span>
+                </p>
+
+                <p>
+                    <strong data-i18n="award.recipients.label">Accepted by</strong>
+                    <span data-i18n="award.recipients.value">
+                        Govind Shukla, Founder & CEO, and Aman Pandey, HR Executive
+                    </span>
+                </p>
+            </div>
+
+            <p class="award-source" data-i18n="award.source">
+                Recognition details based on Inamigos Foundation's
+                published social media announcements.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- IMPACT -->
+<section class="impact-section" id="impact">
+    <div class="container">
+        <div class="section-heading centered">
+            <span class="section-label" data-i18n="impact.label">OUR REPORTED REACH</span>
+            <h2 class="section-title" data-i18n="impact.heading">Every number represents a story.</h2>
+            <p class="section-description" data-i18n="impact.description">
+                A glimpse into the impact reported across Inamigos'
+                initiatives and community efforts.
+            </p>
+        </div>
+
+        <div class="impact-grid">
+            <div class="impact-card">
+                <h3>2,000+</h3>
+                <p data-i18n="impact.children">Children reached through Bachpanshala</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>50,000+</h3>
+                <p data-i18n="impact.seva">Meals and clothing distributed through Seva</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>20,000+</h3>
+                <p data-i18n="impact.trees">Saplings planted through Prakriti</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>900+</h3>
+                <p data-i18n="impact.udaan">Girls reached through Udaan</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>50+</h3>
+                <p data-i18n="impact.jeev">Stray animals fed daily through Jeev</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>30,000+</h3>
+                <p data-i18n="impact.vikas">Interns trained through Vikas</p>
+            </div>
+        </div>
+
+        <p class="impact-disclaimer" data-i18n="impact.disclaimer">
+            Figures are based on information reported by the organisation.
+            They represent reported initiative-level reach and may reflect
+            different reporting periods.
+        </p>
+    </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section class="projects-section" id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label" data-i18n="projects.label">WHAT WE DO</span>
+            <h2 class="section-title" data-i18n="projects.heading">Six initiatives. One shared purpose.</h2>
+            <p class="section-description" data-i18n="projects.description">
+                Each initiative addresses a different social need,
+                bringing people together to create meaningful change.
+            </p>
+        </div>
+
+        <div class="project-grid">
+            {% for key, project in projects.items() %}
+            <article class="project-card project-{{ key }}">
+
+                <div class="project-visual">
+                    <img src="{{ url_for('static', filename='images/projects/' + project.image) }}"
+                        alt="{{ project.name }}">
+
+                    <small data-i18n="category.{{ key }}">
+                        {{ project.category }}
+                    </small>
+                </div>
+
+                <div class="project-card-content">
+                    <h3 data-i18n="project.{{ key }}">{{ project.name }}</h3>
+                    <p data-i18n="description.{{ key }}">{{ project.description }}</p>
+
+                    <a href="{{ url_for('project', project_id=key) }}"
+                       class="text-link" data-i18n="projects.discover">
+                        Discover the initiative →
+                    </a>
+                </div>
+
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+
+<!-- FOUNDER -->
+<section class="founder-section">
+    <div class="container founder-layout">
+
+        <div class="founder-image">
+            <img src="{{ url_for('static', filename='images/founder/gshukla.jpg') }}"
+                alt="Govind Shukla, Founder and CEO of Inamigos Foundation">
+        </div>
+
+        <div class="founder-content">
+            <span class="section-label" data-i18n="founder.label">THE PEOPLE BEHIND THE PURPOSE</span>
+            <h2 class="section-title" data-i18n="founder.heading">Leadership rooted in service.</h2>
+
+            <h3>Govind Shukla</h3>
+            <span class="founder-role" data-i18n="founder.role">Founder & CEO, Inamigos Foundation</span>
+
+            <p data-i18n="founder.description">
+                Founded in 2020, Inamigos Foundation works to bring
+                people together around causes that matter. Its initiatives
+                are driven by a commitment to community participation
+                and positive social impact.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- VOLUNTEERS -->
+<section class="volunteer-section">
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-heading centered">
+            <span class="section-label" data-i18n="volunteers.label">
+                THE PEOPLE WHO MAKE IT HAPPEN
+            </span>
+
+            <h2 class="section-title" data-i18n="volunteers.heading">
+                Change is a collective effort.
+            </h2>
+
+            <p class="section-description" data-i18n="volunteers.description">
+                Volunteers contribute their time, skills and energy
+                to help bring community initiatives to life.
+            </p>
+        </div>
+
+        <!-- VOLUNTEER CARDS -->
+        <div class="volunteer-grid">
+
+            <!-- Faiz -->
+            <div class="volunteer-card">
+                <div class="volunteer-avatar">
+                    <img src="{{ url_for('static', filename='images/volunteers/FK.png') }}"
+                         alt="Faiz Khan">
+                </div>
+                <h3>Faiz Khan</h3>
+                <p data-i18n="volunteers.faiz">Volunteer Supervisor, UP</p>
+            </div>
+
+            <!-- Manavi -->
+            <div class="volunteer-card">
+                <div class="volunteer-avatar">
+                    <img src="{{ url_for('static', filename='images/volunteers/MJ.png') }}"
+                         alt="Manavi Jaiswal">
+                </div>
+                <h3>Manavi Jaiswal</h3>
+                <p data-i18n="volunteers.manavi">Junior Volunteer Associate</p>
+            </div>
+
+            <!-- Akash -->
+            <div class="volunteer-card">
+                <div class="volunteer-avatar">
+                    <img src="{{ url_for('static', filename='images/volunteers/A.png') }}"
+                         alt="Akash">
+                </div>
+                <h3>Akash</h3>
+                <p data-i18n="volunteers.akash">Volunteer Associate</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+        <p class="team-note" data-i18n="volunteers.note">
+            Selected team profiles based on information published
+            by the organisation.
+        </p>
+    </div>
+</section>
+
+
+<!-- COLLECTIVE ACTION -->
+<section class="collective-section">
+    <div class="container collective-content">
+
+        <span class="section-label" data-i18n="collective.label">
+            TOGETHER, WE CAN DO MORE
+        </span>
+
+        <h2 data-i18n="collective.heading">
+            Change is stronger when we work together.
+        </h2>
+
+        <p data-i18n="collective.description">
+            At Inamigos Foundation, collective action is at the heart
+            of our work. Through community participation and partnerships,
+            the organisation works to bring its initiatives to wider
+            audiences and encourage individuals and organisations
+            to contribute towards meaningful social change.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="cta-section" id="contact">
+    <div class="container cta-content">
+        <span class="section-label" data-i18n="cta.label">BE PART OF THE CHANGE</span>
+        <h2 data-i18n="cta.heading">Good things happen when we come together.</h2>
+        <p data-i18n="cta.description">
+            Explore the work of Inamigos Foundation and discover
+            how you can contribute to meaningful community initiatives.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="https://inamigosfoundation.org.in/"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-light" data-i18n="cta.button1">
+                Explore Inamigos
+            </a>
+
+            <a href="https://inamigosfoundation.org.in/"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-cta-outline" data-i18n="cta.button2">
+                Get Involved
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
