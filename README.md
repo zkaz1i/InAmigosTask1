@@ -1,10 +1,10 @@
-# InAmigos Foundation Website
+# Inamigos Foundation Website
 
-A responsive, bilingual website developed for **InAmigos Foundation** to showcase its mission, initiatives, community activities, achievements, and social impact.
+A responsive, bilingual website developed for **Inamigos Foundation** to showcase its mission, initiatives, community activities, achievements, and social impact.
 
 ## About the Project
 
-The website provides an accessible platform for visitors to learn about InAmigos Foundation, explore its six major initiatives, and understand the organisation's work across education, environmental sustainability, animal welfare, women's empowerment, and community development.
+The website provides an accessible platform for visitors to learn about Inamigos Foundation, explore its six major initiatives, and understand the organisation's work across education, environmental sustainability, animal welfare, women's empowerment, and community development.
 
 ## Features
 
@@ -38,7 +38,7 @@ The website provides an accessible platform for visitors to learn about InAmigos
 ## Project Structure
 
 ```text
-InAmigosTask1/
+InamigosTask1/
 │
 ├── app.py
 ├── requirements.txt
@@ -73,13 +73,13 @@ InAmigosTask1/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/zkaz1i/InAmigosTask1.git
+git clone https://github.com/zkaz1i/InamigosTask1.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd InAmigosTask1
+cd InamigosTask1
 ```
 
 ### 3. Create a virtual environment
@@ -122,12 +122,12 @@ The application is deployed using Render.
 
 ## Credits and Sources
 
-Website content and organisational information are based on information published by InAmigos Foundation.
+Website content and organisational information are based on information published by Inamigos Foundation.
 
 For further details, refer to [CONTENT_SOURCES.md](CONTENT_SOURCES.md).
 
-**Official Website:** https://inamigosfoundation.org.in/
+**Official Website:** https://Inamigosfoundation.org.in/
 
 ---
 
-Developed as part of an internship task for **InAmigos Foundation**.
+Developed as part of an internship task for **Inamigos Foundation**.
